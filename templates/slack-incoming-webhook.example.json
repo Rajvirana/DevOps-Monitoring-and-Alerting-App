@@ -1,0 +1,19 @@
+{
+  "text": "Plain-text fallback for notifications clients that do not render blocks.",
+  "blocks": [
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*DevOps Monitor* · `hostname.example`"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "• *warning* CPU usage is above 85%\n  `cpu.load.avg` = 91.2 (> 85)"
+      }
+    }
+  ]
+}

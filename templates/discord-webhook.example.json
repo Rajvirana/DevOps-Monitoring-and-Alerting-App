@@ -1,0 +1,17 @@
+{
+  "content": "**DevOps Monitor** · hostname.example",
+  "embeds": [
+    {
+      "title": "Alerts",
+      "color": 2440456,
+      "fields": [
+        {
+          "name": "warning",
+          "value": "CPU usage is above 85%\n`cpu.load.avg` = 91.2 (> 85)",
+          "inline": false
+        }
+      ],
+      "timestamp": "2026-04-13T12:00:00.000Z"
+    }
+  ]
+}

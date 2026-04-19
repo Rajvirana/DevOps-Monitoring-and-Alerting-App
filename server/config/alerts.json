@@ -1,0 +1,35 @@
+{
+  "pollIntervalMs": 2000,
+  "rules": [
+    {
+      "id": "cpu-high",
+      "metric": "cpu.load.avg",
+      "operator": ">",
+      "threshold": 85,
+      "severity": "warning",
+      "message": "CPU usage is above 85%",
+      "cooldownMs": 60000
+    },
+    {
+      "id": "mem-high",
+      "metric": "memory.usedPercent",
+      "operator": ">",
+      "threshold": 90,
+      "severity": "critical",
+      "message": "Memory usage is above 90%",
+      "cooldownMs": 60000
+    },
+    {
+      "id": "disk-low",
+      "metric": "disk.freePercent",
+      "operator": "<",
+      "threshold": 10,
+      "severity": "critical",
+      "message": "Free disk space is below 10%",
+      "cooldownMs": 120000
+    }
+  ],
+  "webhookUrl": "",
+  "slackWebhookUrl": "",
+  "discordWebhookUrl": ""
+}
